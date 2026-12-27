@@ -1,0 +1,67 @@
+site_name: PopNow Python SDK
+site_description: Typed Python SDK for the PopNow AI API — video, image, music, and speech generation billed pay-as-you-go in USD.
+site_url: https://popnow.readthedocs.io/en/latest/
+repo_url: https://github.com/popnow-ai/popnow-python
+repo_name: popnow-ai/popnow-python
+copyright: >-
+  &copy; PopNow AI &middot;
+  <a href="https://popnow.ai">popnow.ai</a> &middot;
+  <a href="https://popnow.ai/docs">Official Docs</a> &middot;
+  <a href="https://popnow.ai/api/pricing">API Pricing</a>
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: black
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+
+extra:
+  homepage: https://popnow.ai
+  social:
+    - icon: fontawesome/solid/globe
+      link: https://popnow.ai
+      name: PopNow Website
+    - icon: fontawesome/solid/book
+      link: https://popnow.ai/docs
+      name: PopNow Official Documentation
+    - icon: fontawesome/brands/github
+      link: https://github.com/popnow-ai/popnow-python
+      name: PopNow Python SDK on GitHub
+
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Overview: index.md
+  - Quickstart: quickstart.md
+  - API Reference: api-reference.md
+  - Webhooks & Errors: webhooks-and-errors.md
+  - PopNow Docs ↗: https://popnow.ai/docs
+  - PopNow Website ↗: https://popnow.ai
